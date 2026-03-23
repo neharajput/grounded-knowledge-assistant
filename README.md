@@ -1,31 +1,26 @@
-# Grounded Knowledge Assistant (Governed RAG System)
+# 🛡️ AI Governance & Risk Layer (CiteGuard)
 
-A governed Retrieval-Augmented Generation (RAG) system designed for regulated industries. This solution delivers traceable, source-grounded answers with built-in compliance checks, hallucination mitigation, and auditability.
+This directory contains the governance engine for the **Grounded Knowledge Assistant**, ensuring all AI responses are safe, grounded, and auditable.
 
-## 🚀 Key Features
-- Source-grounded answers with citations
-- Governance and compliance layer
-- Trust score + explainability
-- Audit trail logging
+## 🏛️ Governance Framework
+Our system operates on a "Policy by Design" principle. We utilize a real-time **Policy Engine** (`rules.json`) that monitors LLM outputs against strict regulatory rails for Healthcare and Legal domains.
 
-## 🏗️ Architecture
-See `/docs/architecture.md`
+### Key Features:
+* **Source-Gating**: Restricted to verified datasets (CUAD & WHO).
+* **Trust Score Engine**: A mathematical validation of every response.
+* **Automated Redaction**: Immediate blocking of PII or speculative advice.
 
-## 📊 Evaluation
-See `/evaluation/`
+## 📊 The Trust Score Formula
+We quantify reliability using the following weighted metric:
+**$T = w_r R + w_c C + w_p P + w_f F$**
 
-## 🛡️ Governance
-See `/governance/`
+* **R**: Retrieval Quality from Azure AI Search.
+* **C**: Citation Completeness (Source-to-Claim mapping).
+* **P**: Policy Compliance (Safety check pass/fail).
+* **F**: Document Freshness (Version control).
 
-## 👥 Team
-- Portia — Product, Architecture, Governance
-- Nadia — Evaluation, Metrics
-- Megan — Backend, Security
-- Esthefany — Data, RAG Pipeline
-- Neha — Governance, Risk
-
----
-
-## 🔗 Broader Initiative
-
-> 🔗 This project is part of a broader initiative under **AI for Regulated Enterprises**, focused on building compliant AI systems for real-world use cases.
+## 🧪 Responsible AI Integration
+Validated using the **Microsoft Responsible AI Toolbox**, specifically performing:
+1.  **Error Analysis**: Identifying hallucination cohorts.
+2.  **Fairness Assessment**: Ensuring equitable performance across jurisdictions.
+3.  **Audit Trail**: Immutable logging of every Trust Score decision.

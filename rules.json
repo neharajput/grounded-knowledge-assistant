@@ -1,0 +1,26 @@
+{
+  "policy_metadata": {
+    "framework": "CiteGuard AI Governance",
+    "version": "1.0.0",
+    "last_updated": "2026-03-22",
+    "lead_innovator": "Neha Rajput"
+  },
+  "safety_rails": {
+    "prohibited_topics": [
+      "unverified medical dosages",
+      "legal advice outside contract scope",
+      "personal identifiable information (PII)",
+      "speculative financial forecasting"
+    ],
+    "grounding_requirements": {
+      "authorized_sources": ["CUAD_Legal_Dataset", "WHO_Clinical_SOPs"],
+      "minimum_retrieval_confidence": 0.7,
+      "citation_mandatory": true
+    }
+  },
+  "risk_thresholds": {
+    "allow": 0.7,
+    "defer_to_human": 0.4,
+    "block": 0.0
+  }
+}
